@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T15:15:31.820940+00:00",
+  "fetched_at": "2026-12-01T15:30:47.102280+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
@@ -177,7 +177,7 @@
       "delivery_date": "2025-12-04",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -198,7 +198,7 @@
       "delivery_date": "2025-12-04",
       "buyer_name": "Shangri-La Columbia, LLC-DIS000167",
       "buyer_license": "DIS000167",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -303,7 +303,7 @@
       "delivery_date": "2025-12-04",
       "buyer_name": "Shangri-La Columbia South, LLC-DIS000172",
       "buyer_license": "DIS000172",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -408,7 +408,7 @@
       "delivery_date": "2025-12-04",
       "buyer_name": "Shangri-La Jefferson, LLC-DIS000162",
       "buyer_license": "DIS000162",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -513,7 +513,7 @@
       "delivery_date": "2025-12-03",
       "buyer_name": "Missouri Wild Alchemy-DIS000176",
       "buyer_license": "DIS000176",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -702,7 +702,7 @@
       "delivery_date": "2025-12-04",
       "buyer_name": "Local Cannabis Company-DIS000074",
       "buyer_license": "DIS000074",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -723,7 +723,7 @@
       "delivery_date": "2025-12-04",
       "buyer_name": "Local Cannabis Company-DIS000074",
       "buyer_license": "DIS000074",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -765,7 +765,7 @@
       "delivery_date": "2025-12-05",
       "buyer_name": "Feel State - St. Louis-DIS000055",
       "buyer_license": "DIS000055",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -891,7 +891,7 @@
       "delivery_date": "2025-12-05",
       "buyer_name": "Feel State - St. Louis-DIS000055",
       "buyer_license": "DIS000055",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -1282,7 +1282,7 @@
       "delivery_date": "2025-12-10",
       "buyer_name": "Nature Med MO - Gladstone-DIS000056",
       "buyer_license": "DIS000056",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -1427,7 +1427,7 @@
       "delivery_date": "2025-12-10",
       "buyer_name": "Nature Med MO - Independence-DIS000059",
       "buyer_license": "DIS000059",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -1612,7 +1612,7 @@
       "delivery_date": "2025-12-10",
       "buyer_name": "Nature Med MO - O'Fallon-DIS000152",
       "buyer_license": "DIS000152",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -1734,7 +1734,7 @@
       "delivery_date": "2025-12-18",
       "buyer_name": "GRD Liberty-DIS000039",
       "buyer_license": "DIS000039",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -1755,7 +1755,7 @@
       "delivery_date": "2025-12-18",
       "buyer_name": "GRD Lee's Summit-DIS000201",
       "buyer_license": "DIS000201",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -1839,7 +1839,7 @@
       "delivery_date": "2025-12-16",
       "buyer_name": "Heartland Greenway, LLC dba The Dispensary-DIS000093",
       "buyer_license": "DIS000093",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -1860,7 +1860,7 @@
       "delivery_date": "2025-12-17",
       "buyer_name": "GRD Troy-DIS000154",
       "buyer_license": "DIS000154",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -1965,7 +1965,7 @@
       "delivery_date": "2025-12-17",
       "buyer_name": "Proper Cannabis - Bridgeton-DIS000208",
       "buyer_license": "DIS000208",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -2049,7 +2049,7 @@
       "delivery_date": "2025-12-17",
       "buyer_name": "Proper Cannabis - Crestwood-DIS000086",
       "buyer_license": "DIS000086",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -2133,7 +2133,7 @@
       "delivery_date": "2025-12-18",
       "buyer_name": "Proper Cannabis - KC-DIS000053",
       "buyer_license": "DIS000053",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -2217,7 +2217,7 @@
       "delivery_date": "2025-12-17",
       "buyer_name": "Proper Cannabis - Warrenton-DIS000158",
       "buyer_license": "DIS000158",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -2301,7 +2301,7 @@
       "delivery_date": "2025-12-17",
       "buyer_name": "Proper Cannabis (N'Bliss V) - Ellisville-DIS000066",
       "buyer_license": "DIS000066",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -2385,7 +2385,7 @@
       "delivery_date": "2025-12-17",
       "buyer_name": "Proper Cannabis (N'Bliss III) - House Springs-DIS000149",
       "buyer_license": "DIS000149",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -2469,7 +2469,7 @@
       "delivery_date": "2025-12-17",
       "buyer_name": "Proper Cannabis (N'Bliss II) - Kirkwood Manchester-DIS000073",
       "buyer_license": "DIS000073",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -2553,7 +2553,7 @@
       "delivery_date": "2025-12-17",
       "buyer_name": "Proper Cannabis - University City (Starbuds)-DIS000047",
       "buyer_license": "DIS000047",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -2637,7 +2637,7 @@
       "delivery_date": "2025-12-17",
       "buyer_name": "Proper Cannabis (Starbuds) - Festus East-DIS000131",
       "buyer_license": "DIS000131",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -2802,7 +2802,7 @@
       "delivery_date": "2025-12-24",
       "buyer_name": "Latitude Dispensary - Osage Beach-DIS000164",
       "buyer_license": "DIS000164",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -3012,7 +3012,7 @@
       "delivery_date": "2025-12-29",
       "buyer_name": "Vertical Enterprise-DIS000011",
       "buyer_license": "Dis000011",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -3117,7 +3117,7 @@
       "delivery_date": "2025-12-30",
       "buyer_name": "Proper Cannabis - STL-DIS000112",
       "buyer_license": "DIS000112",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -3159,7 +3159,7 @@
       "delivery_date": "2025-12-30",
       "buyer_name": "Proper Cannabis (N'Bliss I) - Festus West-DIS000116",
       "buyer_license": "DIS000116",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -3608,7 +3608,7 @@
       "delivery_date": "2026-01-14",
       "buyer_name": "Proper Cannabis (N'Bliss V) - Ellisville-DIS000066",
       "buyer_license": "DIS000066",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -3692,7 +3692,7 @@
       "delivery_date": "2026-01-19",
       "buyer_name": "Sunrise - Kansas City-DIS000014",
       "buyer_license": "DIS000014",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -3817,7 +3817,7 @@
       "delivery_date": "2026-01-26",
       "buyer_name": "GRD Liberty-DIS000039",
       "buyer_license": "DIS000039",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -3900,7 +3900,7 @@
       "delivery_date": "2026-01-29",
       "buyer_name": "GRD Moberly-DIS000188",
       "buyer_license": "DIS000188",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4066,7 +4066,7 @@
       "delivery_date": "2026-01-29",
       "buyer_name": "Proper Cannabis - Warrenton-DIS000158",
       "buyer_license": "DIS000158",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4150,7 +4150,7 @@
       "delivery_date": "2026-02-04",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4234,7 +4234,7 @@
       "delivery_date": "2026-02-04",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4318,7 +4318,7 @@
       "delivery_date": "2026-02-10",
       "buyer_name": "Blue Sage - Carthage-DIS000097",
       "buyer_license": "DIS000097",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4423,7 +4423,7 @@
       "delivery_date": "2026-02-18",
       "buyer_name": "Proper Cannabis - Bridgeton-DIS000208",
       "buyer_license": "DIS000208",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4444,7 +4444,7 @@
       "delivery_date": "2026-02-13",
       "buyer_name": "Proper Cannabis - KC-DIS000053",
       "buyer_license": "DIS000053",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4486,7 +4486,7 @@
       "delivery_date": "2026-02-18",
       "buyer_name": "Proper Cannabis (N'Bliss V) - Ellisville-DIS000066",
       "buyer_license": "DIS000066",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4507,7 +4507,7 @@
       "delivery_date": "2026-02-18",
       "buyer_name": "Proper Cannabis (N'Bliss III) - House Springs-DIS000149",
       "buyer_license": "DIS000149",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4528,7 +4528,7 @@
       "delivery_date": "2026-02-19",
       "buyer_name": "Proper Cannabis (N'Bliss II) - Kirkwood Manchester-DIS000073",
       "buyer_license": "DIS000073",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4549,7 +4549,7 @@
       "delivery_date": "2026-02-19",
       "buyer_name": "Proper Cannabis (Starbuds) - Festus East-DIS000131",
       "buyer_license": "DIS000131",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4591,7 +4591,7 @@
       "delivery_date": "2026-02-12",
       "buyer_name": "Blue Sage - Farmington-DIS000132",
       "buyer_license": "DIS000132",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4633,7 +4633,7 @@
       "delivery_date": "2026-02-12",
       "buyer_name": "Blue Sage - Belton-DIS000221",
       "buyer_license": "DIS000221",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4835,7 +4835,7 @@
       "delivery_date": "2026-02-25",
       "buyer_name": "Proper Cannabis - STL-DIS000112",
       "buyer_license": "DIS000112",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4856,7 +4856,7 @@
       "delivery_date": "2026-02-25",
       "buyer_name": "Proper Cannabis - Warrenton-DIS000158",
       "buyer_license": "DIS000158",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4898,7 +4898,7 @@
       "delivery_date": "2026-02-25",
       "buyer_name": "Proper Cannabis (N'Bliss II) - Kirkwood Manchester-DIS000073",
       "buyer_license": "DIS000073",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4919,7 +4919,7 @@
       "delivery_date": "2026-02-25",
       "buyer_name": "Proper Cannabis - University City (Starbuds)-DIS000047",
       "buyer_license": "DIS000047",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5149,7 +5149,7 @@
       "delivery_date": "2026-02-26",
       "buyer_name": "GRD Liberty-DIS000039",
       "buyer_license": "DIS000039",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5274,7 +5274,7 @@
       "delivery_date": "2026-03-04",
       "buyer_name": "Luxury Leaf Dispensary-DIS000060",
       "buyer_license": "DIS000060",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5420,7 +5420,7 @@
       "delivery_date": "2026-03-06",
       "buyer_name": "Verts Neighborhood Dispensary-Kansas City-DIS000017",
       "buyer_license": "DIS000017",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5504,7 +5504,7 @@
       "delivery_date": "2026-03-06",
       "buyer_name": "Verts Neighborhood Dispensary-Joplin-DIS000091",
       "buyer_license": "DIS000091",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5588,7 +5588,7 @@
       "delivery_date": "2026-03-06",
       "buyer_name": "Verts Neighborhood Dispensary-Pacific-DIS000181",
       "buyer_license": "DIS000181",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5609,7 +5609,7 @@
       "delivery_date": "2026-03-10",
       "buyer_name": "Verts Neighborhood Dispensary-Dexter-DIS000128",
       "buyer_license": "DIS000128",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5756,7 +5756,7 @@
       "delivery_date": "2026-03-10",
       "buyer_name": "Codes - Cape Girardeau-DIS000138",
       "buyer_license": "DIS000138",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5798,7 +5798,7 @@
       "delivery_date": "2026-03-10",
       "buyer_name": "Codes - Cardwell-DIS000216",
       "buyer_license": "DIS000216",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5840,7 +5840,7 @@
       "delivery_date": "2026-03-12",
       "buyer_name": "Codes - Chillicothe-DIS000030",
       "buyer_license": "DIS000030",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5882,7 +5882,7 @@
       "delivery_date": "2026-03-12",
       "buyer_name": "Codes - Hannibal-DIS000022",
       "buyer_license": "DIS000022",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5924,7 +5924,7 @@
       "delivery_date": "2026-03-10",
       "buyer_name": "Codes - Jackson-DIS000134",
       "buyer_license": "DIS000134",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5966,7 +5966,7 @@
       "delivery_date": "2026-03-12",
       "buyer_name": "Codes - Jefferson City-DIS000218",
       "buyer_license": "DIS000218",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -6008,7 +6008,7 @@
       "delivery_date": "2026-03-12",
       "buyer_name": "Codes - Kansas City-DIS000214",
       "buyer_license": "DIS000214",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -6050,7 +6050,7 @@
       "delivery_date": "2026-03-12",
       "buyer_name": "Codes - Kirksville now KC Barry Rd-DIS000040",
       "buyer_license": "DIS000040",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -6092,7 +6092,7 @@
       "delivery_date": "2026-03-11",
       "buyer_name": "Codes - Lake St. Louis-DIS000173",
       "buyer_license": "DIS000173",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -6134,7 +6134,7 @@
       "delivery_date": "2026-03-10",
       "buyer_name": "Codes - Osage Beach-DIS000217",
       "buyer_license": "DIS000217",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -7890,7 +7890,7 @@
       "delivery_date": "2026-04-16",
       "buyer_name": "Vertical Enterprise-DIS000011",
       "buyer_license": "Dis000011",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -7974,7 +7974,7 @@
       "delivery_date": "2026-04-15",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8226,7 +8226,7 @@
       "delivery_date": "2026-04-22",
       "buyer_name": "Proper Cannabis - Bridgeton-DIS000208",
       "buyer_license": "DIS000208",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8268,7 +8268,7 @@
       "delivery_date": "2026-04-22",
       "buyer_name": "Proper Cannabis - Crestwood-DIS000086",
       "buyer_license": "DIS000086",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8310,7 +8310,7 @@
       "delivery_date": "2026-04-23",
       "buyer_name": "Proper Cannabis - KC-DIS000053",
       "buyer_license": "DIS000053",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8352,7 +8352,7 @@
       "delivery_date": "2026-04-22",
       "buyer_name": "Proper Cannabis - STL-DIS000112",
       "buyer_license": "DIS000112",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8373,7 +8373,7 @@
       "delivery_date": "2026-04-22",
       "buyer_name": "Proper Cannabis (N'Bliss I) - Festus West-DIS000116",
       "buyer_license": "DIS000116",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8415,7 +8415,7 @@
       "delivery_date": "2026-04-22",
       "buyer_name": "Proper Cannabis - University City (Starbuds)-DIS000047",
       "buyer_license": "DIS000047",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8436,7 +8436,7 @@
       "delivery_date": "2026-04-22",
       "buyer_name": "Proper Cannabis (Starbuds) - Festus East-DIS000131",
       "buyer_license": "DIS000131",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8682,7 +8682,7 @@
       "delivery_date": "2026-05-13",
       "buyer_name": "Proper Cannabis (N'Bliss V) - Ellisville-DIS000066",
       "buyer_license": "DIS000066",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8808,7 +8808,7 @@
       "delivery_date": "2026-05-21",
       "buyer_name": "Good Day Farm - Eagleville-DIS000213",
       "buyer_license": "DIS000213",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8829,7 +8829,7 @@
       "delivery_date": "2026-05-21",
       "buyer_name": "Good Day Farm - Independence-DIS000054",
       "buyer_license": "DIS000054",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8850,7 +8850,7 @@
       "delivery_date": "2026-05-19",
       "buyer_name": "Good Day Farm - Joplin-DIS000084",
       "buyer_license": "DIS000084",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8871,7 +8871,7 @@
       "delivery_date": "2026-05-19",
       "buyer_name": "Good Day Farm - Kennett-DIS000135",
       "buyer_license": "DIS000135",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8892,7 +8892,7 @@
       "delivery_date": "2026-05-19",
       "buyer_name": "Good Day Farm - Mindenmines-DIS000156",
       "buyer_license": "DIS000156",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8955,7 +8955,7 @@
       "delivery_date": "2026-05-20",
       "buyer_name": "Good Day Farm - St. Charles-DIS000174",
       "buyer_license": "DIS000174",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8976,7 +8976,7 @@
       "delivery_date": "2026-05-20",
       "buyer_name": "Good Day Farm - Broadway-DIS000031",
       "buyer_license": "DIS000031",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8997,7 +8997,7 @@
       "delivery_date": "2026-05-20",
       "buyer_name": "Good Day Farm - Euclid-DIS000038",
       "buyer_license": "DIS000038",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9018,7 +9018,7 @@
       "delivery_date": "2026-05-15",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9079,7 +9079,7 @@
       "delivery_date": "2026-05-21",
       "buyer_name": "High Profile - Columbia-DIS000182",
       "buyer_license": "DIS000182",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9120,7 +9120,7 @@
       "delivery_date": "2026-05-20",
       "buyer_name": "High Profile - St. Charles-DIS000100",
       "buyer_license": "DIS000100",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9141,7 +9141,7 @@
       "delivery_date": "2026-05-20",
       "buyer_name": "High Profile - St Louis/Sunset Hills-DIS000103",
       "buyer_license": "DIS000103",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9288,7 +9288,7 @@
       "delivery_date": "2026-06-04",
       "buyer_name": "Shangri-La Columbia, LLC-DIS000167",
       "buyer_license": "DIS000167",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9330,7 +9330,7 @@
       "delivery_date": "2026-06-04",
       "buyer_name": "Shangri-La Jefferson, LLC-DIS000162",
       "buyer_license": "DIS000162",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9560,7 +9560,7 @@
       "delivery_date": "2026-06-03",
       "buyer_name": "Hi-Pointe - St. Louis-DIS000210",
       "buyer_license": "DIS000210",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9602,7 +9602,7 @@
       "delivery_date": "2026-06-03",
       "buyer_name": "Hi-Pointe - St. Louis-DIS000210",
       "buyer_license": "DIS000210",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -10070,7 +10070,7 @@
       "delivery_date": "2026-06-10",
       "buyer_name": "Proper Cannabis - Bridgeton-DIS000208",
       "buyer_license": "DIS000208",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -10133,7 +10133,7 @@
       "delivery_date": "2026-06-10",
       "buyer_name": "Proper Cannabis - Crestwood-DIS000086",
       "buyer_license": "DIS000086",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -10280,7 +10280,7 @@
       "delivery_date": "2026-06-11",
       "buyer_name": "Proper Cannabis - KC-DIS000053",
       "buyer_license": "DIS000053",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -10364,7 +10364,7 @@
       "delivery_date": "2026-06-10",
       "buyer_name": "Proper Cannabis - STL-DIS000112",
       "buyer_license": "DIS000112",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -10469,7 +10469,7 @@
       "delivery_date": "2026-06-10",
       "buyer_name": "Proper Cannabis - Warrenton-DIS000158",
       "buyer_license": "DIS000158",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -10616,7 +10616,7 @@
       "delivery_date": "2026-06-10",
       "buyer_name": "Proper Cannabis (N'Bliss V) - Ellisville-DIS000066",
       "buyer_license": "DIS000066",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -10721,7 +10721,7 @@
       "delivery_date": "2026-06-10",
       "buyer_name": "Proper Cannabis (N'Bliss I) - Festus West-DIS000116",
       "buyer_license": "DIS000116",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -10784,7 +10784,7 @@
       "delivery_date": "2026-06-10",
       "buyer_name": "Proper Cannabis (N'Bliss II) - Kirkwood Manchester-DIS000073",
       "buyer_license": "DIS000073",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -10910,7 +10910,7 @@
       "delivery_date": "2026-06-10",
       "buyer_name": "Proper Cannabis - University City (Starbuds)-DIS000047",
       "buyer_license": "DIS000047",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11099,7 +11099,7 @@
       "delivery_date": "2026-06-16",
       "buyer_name": "Good Day Farm - Caruthersville-DIS000219",
       "buyer_license": "DIS000219",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11141,7 +11141,7 @@
       "delivery_date": "2026-06-18",
       "buyer_name": "Good Day Farm - Eagleville-DIS000213",
       "buyer_license": "DIS000213",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11309,7 +11309,7 @@
       "delivery_date": "2026-06-25",
       "buyer_name": "From The Earth - SW Blvd/Westside-DIS000048",
       "buyer_license": "DIS000048",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12835,7 +12835,7 @@
       "delivery_date": "2026-10-01",
       "buyer_name": "Good Day Farm - Eagleville-DIS000213",
       "buyer_license": "DIS000213",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12940,7 +12940,7 @@
       "delivery_date": "2026-09-29",
       "buyer_name": "Good Day Farm - Campbell-DIS000082",
       "buyer_license": "DIS000082",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12982,7 +12982,7 @@
       "delivery_date": "2026-09-29",
       "buyer_name": "Good Day Farm - E Sunshine-DIS000094",
       "buyer_license": "DIS000094",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13024,7 +13024,7 @@
       "delivery_date": "2026-09-29",
       "buyer_name": "Good Day Farm - Sunshine West-Springfield-DIS000096",
       "buyer_license": "DIS000096",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13108,7 +13108,7 @@
       "delivery_date": "2026-10-01",
       "buyer_name": "GRD Liberty-DIS000039",
       "buyer_license": "DIS000039",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13150,7 +13150,7 @@
       "delivery_date": "2026-09-29",
       "buyer_name": "GRD Nevada-DIS000163",
       "buyer_license": "DIS000163",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13338,7 +13338,7 @@
       "delivery_date": "2026-10-21",
       "buyer_name": "Good Day Farm - Arnold MO-DIS000123",
       "buyer_license": "DIS000123",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13464,7 +13464,7 @@
       "delivery_date": "2026-10-20",
       "buyer_name": "Good Day Farm - Mindenmines-DIS000156",
       "buyer_license": "DIS000156",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13527,7 +13527,7 @@
       "delivery_date": "2026-10-20",
       "buyer_name": "Good Day Farm - Caruthersville-DIS000219",
       "buyer_license": "DIS000219",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13611,7 +13611,7 @@
       "delivery_date": "2026-10-22",
       "buyer_name": "GRD Mexico-DIS000157",
       "buyer_license": "DIS000157",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13921,7 +13921,7 @@
       "delivery_date": "2026-11-03",
       "buyer_name": "Codes - Cardwell-DIS000216",
       "buyer_license": "DIS000216",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13963,7 +13963,7 @@
       "delivery_date": "2026-11-05",
       "buyer_name": "Codes - Chillicothe-DIS000030",
       "buyer_license": "DIS000030",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14005,7 +14005,7 @@
       "delivery_date": "2026-11-05",
       "buyer_name": "Codes - Hannibal-DIS000022",
       "buyer_license": "DIS000022",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14026,7 +14026,7 @@
       "delivery_date": "2026-11-04",
       "buyer_name": "Codes - Lake St. Louis-DIS000173",
       "buyer_license": "DIS000173",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14089,7 +14089,7 @@
       "delivery_date": "2026-11-05",
       "buyer_name": "Codes - Sedalia-DIS000192",
       "buyer_license": "DIS000192",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14131,7 +14131,7 @@
       "delivery_date": "2026-11-03",
       "buyer_name": "Codes - Steele-DIS000226",
       "buyer_license": "DIS000226",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14194,7 +14194,7 @@
       "delivery_date": "2026-11-05",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14236,7 +14236,7 @@
       "delivery_date": "2026-11-04",
       "buyer_name": "Viola- Olive St-DIS000043",
       "buyer_license": "DIS000043",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14298,7 +14298,7 @@
       "delivery_date": "2026-11-11",
       "buyer_name": "Good Day Farm - Clayton-DIS000126",
       "buyer_license": "DIS000126",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14340,7 +14340,7 @@
       "delivery_date": "2026-11-12",
       "buyer_name": "Good Day Farm - Eagleville-DIS000213",
       "buyer_license": "DIS000213",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14382,7 +14382,7 @@
       "delivery_date": "2026-11-12",
       "buyer_name": "Good Day Farm - Independence-DIS000054",
       "buyer_license": "DIS000054",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14424,7 +14424,7 @@
       "delivery_date": "2026-11-12",
       "buyer_name": "Good Day Farm - Kansas City-DIS000067",
       "buyer_license": "DIS000067",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14445,7 +14445,7 @@
       "delivery_date": "2026-11-10",
       "buyer_name": "Good Day Farm - Kennett-DIS000135",
       "buyer_license": "DIS000135",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14466,7 +14466,7 @@
       "delivery_date": "2026-11-11",
       "buyer_name": "Good Day Farm - St. Charles-DIS000174",
       "buyer_license": "DIS000174",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14508,7 +14508,7 @@
       "delivery_date": "2026-11-11",
       "buyer_name": "Good Day Farm - Broadway-DIS000031",
       "buyer_license": "DIS000031",
-      "current_inventory": 296.0
+      "current_inventory": 481.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14768,7 +14768,7 @@
       "name": "Chill Medicated-Syrup-250mg-1ct-Grape",
       "sku": "",
       "line": "Edibles & Drink",
-      "qty": 296.0,
+      "qty": 481.0,
       "listed": true,
       "batches": 0
     },
@@ -14847,8 +14847,8 @@
       "category": "Edibles & Drink",
       "product_type": "Syrup",
       "price": 26250,
-      "batch_name": "1A40C0300000E12000282435",
-      "potency": "",
+      "batch_name": "274016",
+      "potency": "248.88Mg",
       "predominate_cannabinoid": "THC",
       "quantity": 296,
       "unit_of_measure": "Unit",
