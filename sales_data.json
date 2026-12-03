@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T03:45:37.285579+00:00",
+  "fetched_at": "2026-12-03T04:00:49.954718+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
@@ -150,10 +150,10 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "250 Mg",
       "order_price": 19687,
-      "order_status": "Order Submitted",
+      "order_status": "Order Approved",
       "payment_status": "unpaid",
       "order_date": "2026-12-02",
-      "delivery_date": null,
+      "delivery_date": "2026-12-03",
       "buyer_name": "Good Day Farm - Eagleville-DIS000213",
       "buyer_license": "DIS000213",
       "current_inventory": 406.0
