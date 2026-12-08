@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T15:45:28.865877+00:00",
+  "fetched_at": "2026-12-08T16:00:46.912200+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
@@ -14840,7 +14840,7 @@
       "unit_size_weight": "500 Mg",
       "order_price": 45000,
       "order_status": "Complete",
-      "payment_status": "unpaid",
+      "payment_status": "completed",
       "order_date": "2026-11-04",
       "delivery_date": "2026-11-05",
       "buyer_name": "From The Earth - Brookside-DIS000045",
