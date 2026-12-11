@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-11T14:15:32.742733+00:00",
+  "fetched_at": "2026-12-11T14:30:43.510547+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
     "Completed"
   ],
   "per_status_counts": {
-    "Open": 19,
+    "Open": 17,
     "Completed": 725
   },
-  "row_count": 744,
+  "row_count": 742,
   "rows": [
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -24,13 +24,13 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "300 Mg",
       "order_price": 23625,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-05",
       "delivery_date": "2026-12-10",
       "buyer_name": "GRD Lee's Summit-DIS000201",
       "buyer_license": "DIS000201",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -45,13 +45,13 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "300 Mg",
       "order_price": 23625,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-05",
       "delivery_date": "2026-12-10",
       "buyer_name": "GRD Lee's Summit-DIS000201",
       "buyer_license": "DIS000201",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -66,7 +66,7 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "250 Mg",
       "order_price": 23625,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-05",
       "delivery_date": "2026-12-10",
@@ -87,7 +87,7 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "250 Mg",
       "order_price": 23625,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-05",
       "delivery_date": "2026-12-10",
@@ -114,7 +114,7 @@
       "delivery_date": "2026-12-10",
       "buyer_name": "GRD Columbia-DIS000160",
       "buyer_license": "DIS000160",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -171,13 +171,13 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "300 Mg",
       "order_price": 23625,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-05",
       "delivery_date": "2026-12-10",
       "buyer_name": "GRD Moberly-DIS000188",
       "buyer_license": "DIS000188",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -192,13 +192,13 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "300 Mg",
       "order_price": 23625,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-05",
       "delivery_date": "2026-12-10",
       "buyer_name": "GRD Moberly-DIS000188",
       "buyer_license": "DIS000188",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -213,7 +213,7 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "250 Mg",
       "order_price": 23625,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-05",
       "delivery_date": "2026-12-10",
@@ -234,7 +234,7 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "250 Mg",
       "order_price": 23625,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-05",
       "delivery_date": "2026-12-10",
@@ -255,7 +255,7 @@
       "unit_of_measure": "Unit",
       "unit_size_weight": "250 Mg",
       "order_price": 2,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-07",
       "delivery_date": "2026-12-10",
@@ -276,55 +276,13 @@
       "unit_of_measure": "Unit",
       "unit_size_weight": "200 Mg",
       "order_price": 2,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-07",
       "delivery_date": "2026-12-10",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
       "current_inventory": 735.0
-    },
-    {
-      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
-      "order": "45338",
-      "product_name": "Chill Medicated- Zero Sugar Syrup-300mg-1ct-Lemon Lime",
-      "product_category": "Edibles & Drink",
-      "product_type": "Syrup",
-      "batch_name": "1A40C0300000E12000243566",
-      "potency": "275.83Mg",
-      "predominate_cannabinoid": "THC",
-      "quantity": 1,
-      "unit_of_measure": "Unit",
-      "unit_size_weight": "300 Mg",
-      "order_price": 1,
-      "order_status": "Order Approved",
-      "payment_status": "unpaid",
-      "order_date": "2026-12-07",
-      "delivery_date": "2026-12-10",
-      "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
-      "buyer_license": "DIS000057",
-      "current_inventory": 599.0
-    },
-    {
-      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
-      "order": "45338",
-      "product_name": "Chill Medicated- Zero Sugar Syrup-300mg-1ct-Blue Razz",
-      "product_category": "Edibles & Drink",
-      "product_type": "Syrup",
-      "batch_name": "1A40C0300000E12000243567",
-      "potency": "280.13Mg",
-      "predominate_cannabinoid": "THC",
-      "quantity": 1,
-      "unit_of_measure": "Unit",
-      "unit_size_weight": "300 Mg",
-      "order_price": 1,
-      "order_status": "Order Approved",
-      "payment_status": "unpaid",
-      "order_date": "2026-12-07",
-      "delivery_date": "2026-12-10",
-      "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
-      "buyer_license": "DIS000057",
-      "current_inventory": 494.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -339,7 +297,7 @@
       "unit_of_measure": "Unit",
       "unit_size_weight": "250 Mg",
       "order_price": 1,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-07",
       "delivery_date": "2026-12-10",
@@ -360,7 +318,7 @@
       "unit_of_measure": "Unit",
       "unit_size_weight": "250 Mg",
       "order_price": 1,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-07",
       "delivery_date": "2026-12-10",
@@ -381,7 +339,7 @@
       "unit_of_measure": "Unit",
       "unit_size_weight": "1000 Mg",
       "order_price": 2,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-07",
       "delivery_date": "2026-12-10",
@@ -402,7 +360,7 @@
       "unit_of_measure": "Unit",
       "unit_size_weight": "200 Mg",
       "order_price": 0,
-      "order_status": "Order Approved",
+      "order_status": "Delivered",
       "payment_status": "unpaid",
       "order_date": "2026-12-07",
       "delivery_date": "2026-12-10",
@@ -4696,7 +4654,7 @@
       "delivery_date": "2026-02-10",
       "buyer_name": "Blue Sage - Carthage-DIS000097",
       "buyer_license": "DIS000097",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4927,7 +4885,7 @@
       "delivery_date": "2026-02-13",
       "buyer_name": "MOHW - Washington-DIS000145",
       "buyer_license": "DIS000145",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -4969,7 +4927,7 @@
       "delivery_date": "2026-02-12",
       "buyer_name": "Blue Sage - Farmington-DIS000132",
       "buyer_license": "DIS000132",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5011,7 +4969,7 @@
       "delivery_date": "2026-02-12",
       "buyer_name": "Blue Sage - Belton-DIS000221",
       "buyer_license": "DIS000221",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5297,7 +5255,7 @@
       "delivery_date": "2026-02-27",
       "buyer_name": "Hippos Chesterfield-DIS000129",
       "buyer_license": "DIS000129",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5318,7 +5276,7 @@
       "delivery_date": "2026-02-27",
       "buyer_name": "Hippos Chesterfield-DIS000129",
       "buyer_license": "DIS000129",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5360,7 +5318,7 @@
       "delivery_date": "2026-02-27",
       "buyer_name": "Hippos Springfield-DIS000087",
       "buyer_license": "DIS000087",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5610,7 +5568,7 @@
       "delivery_date": "2026-03-04",
       "buyer_name": "Luxury Leaf Dispensary-DIS000060",
       "buyer_license": "DIS000060",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -7246,7 +7204,7 @@
       "delivery_date": "2026-03-11",
       "buyer_name": "North Dispensary - Hillsboro-DIS000136",
       "buyer_license": "DIS000136",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -7267,7 +7225,7 @@
       "delivery_date": "2026-03-11",
       "buyer_name": "North Dispensary - Pevely-DIS000165",
       "buyer_license": "DIS000165",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -7455,7 +7413,7 @@
       "delivery_date": "2026-03-26",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -7476,7 +7434,7 @@
       "delivery_date": "2026-03-26",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8061,7 +8019,7 @@
       "delivery_date": "2026-04-08",
       "buyer_name": "Luxury Leaf Dispensary-DIS000060",
       "buyer_license": "DIS000060",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8082,7 +8040,7 @@
       "delivery_date": "2026-04-08",
       "buyer_name": "Luxury Leaf Dispensary-DIS000060",
       "buyer_license": "DIS000060",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8205,7 +8163,7 @@
       "delivery_date": "2026-04-16",
       "buyer_name": "Vertical Enterprise-DIS000011",
       "buyer_license": "Dis000011",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8226,7 +8184,7 @@
       "delivery_date": "2026-04-16",
       "buyer_name": "Vertical Enterprise-DIS000011",
       "buyer_license": "Dis000011",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8394,7 +8352,7 @@
       "delivery_date": "2026-04-16",
       "buyer_name": "Verts Neighborhood Dispensary-Kansas City-DIS000017",
       "buyer_license": "DIS000017",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11792,7 +11750,7 @@
       "delivery_date": "2026-07-08",
       "buyer_name": "Viola- Olive St-DIS000043",
       "buyer_license": "DIS000043",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11813,7 +11771,7 @@
       "delivery_date": "2026-07-08",
       "buyer_name": "Viola- Olive St-DIS000043",
       "buyer_license": "DIS000043",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11917,7 +11875,7 @@
       "delivery_date": "2026-07-16",
       "buyer_name": "GRD Lee's Summit-DIS000201",
       "buyer_license": "DIS000201",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11938,7 +11896,7 @@
       "delivery_date": "2026-07-16",
       "buyer_name": "GRD Lee's Summit-DIS000201",
       "buyer_license": "DIS000201",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11959,7 +11917,7 @@
       "delivery_date": "2026-07-14",
       "buyer_name": "GRD Nevada-DIS000163",
       "buyer_license": "DIS000163",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11980,7 +11938,7 @@
       "delivery_date": "2026-07-14",
       "buyer_name": "GRD Nevada-DIS000163",
       "buyer_license": "DIS000163",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12289,7 +12247,7 @@
       "delivery_date": "2026-08-05",
       "buyer_name": "Viola- Olive St-DIS000043",
       "buyer_license": "DIS000043",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12330,7 +12288,7 @@
       "delivery_date": "2026-08-06",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12351,7 +12309,7 @@
       "delivery_date": "2026-08-06",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12392,7 +12350,7 @@
       "delivery_date": "2026-08-11",
       "buyer_name": "GRD Columbia-DIS000160",
       "buyer_license": "DIS000160",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12413,7 +12371,7 @@
       "delivery_date": "2026-08-11",
       "buyer_name": "GRD Columbia-DIS000160",
       "buyer_license": "DIS000160",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12494,7 +12452,7 @@
       "delivery_date": "2026-08-27",
       "buyer_name": "Fresh Karma - Warrensburg-DIS000229",
       "buyer_license": "DIS000229",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12515,7 +12473,7 @@
       "delivery_date": "2026-09-01",
       "buyer_name": "Verts Neighborhood Dispensary-Joplin-DIS000091",
       "buyer_license": "DIS000091",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12899,7 +12857,7 @@
       "delivery_date": "2026-09-10",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12920,7 +12878,7 @@
       "delivery_date": "2026-09-10",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13632,7 +13590,7 @@
       "delivery_date": "2026-10-08",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14111,7 +14069,7 @@
       "delivery_date": "2026-10-29",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14132,7 +14090,7 @@
       "delivery_date": "2026-10-29",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14174,7 +14132,7 @@
       "delivery_date": "2026-11-05",
       "buyer_name": "Good Day Farm | Greenlight - Independence-DIS000061",
       "buyer_license": "DIS000061",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14572,7 +14530,7 @@
       "delivery_date": "2026-11-04",
       "buyer_name": "Viola- Olive St-DIS000043",
       "buyer_license": "DIS000043",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15073,7 +15031,7 @@
       "delivery_date": "2026-11-19",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15345,7 +15303,7 @@
       "delivery_date": "2026-12-08",
       "buyer_name": "GRD Nevada-DIS000163",
       "buyer_license": "DIS000163",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15387,7 +15345,7 @@
       "delivery_date": "2026-12-09",
       "buyer_name": "GRD Troy-DIS000154",
       "buyer_license": "DIS000154",
-      "current_inventory": 599.0
+      "current_inventory": 600.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15408,7 +15366,7 @@
       "delivery_date": "2026-12-09",
       "buyer_name": "GRD Troy-DIS000154",
       "buyer_license": "DIS000154",
-      "current_inventory": 494.0
+      "current_inventory": 495.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15572,7 +15530,7 @@
       "name": "Chill Medicated- Zero Sugar Syrup-300mg-1ct-Lemon Lime",
       "sku": "",
       "line": "Edibles & Drink",
-      "qty": 599.0,
+      "qty": 600.0,
       "listed": true,
       "batches": 0
     },
@@ -15580,7 +15538,7 @@
       "name": "Chill Medicated- Zero Sugar Syrup-300mg-1ct-Blue Razz",
       "sku": "",
       "line": "Edibles & Drink",
-      "qty": 494.0,
+      "qty": 495.0,
       "listed": true,
       "batches": 0
     },
