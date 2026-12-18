@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T05:00:50.210104+00:00",
+  "fetched_at": "2026-12-18T05:15:46.863157+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
@@ -2782,7 +2782,7 @@
       "payment_status": "completed",
       "order_date": "2025-12-17",
       "delivery_date": "2025-12-18",
-      "buyer_name": "Key Cannabis - KC East - Front St-DIS000078",
+      "buyer_name": "Key Cannabis - Independence -DIS000078",
       "buyer_license": "DIS000078"
     },
     {
@@ -2802,7 +2802,7 @@
       "payment_status": "completed",
       "order_date": "2025-12-17",
       "delivery_date": "2025-12-18",
-      "buyer_name": "Key Cannabis - KC East - Front St-DIS000078",
+      "buyer_name": "Key Cannabis - Independence -DIS000078",
       "buyer_license": "DIS000078"
     },
     {
@@ -2822,7 +2822,7 @@
       "payment_status": "completed",
       "order_date": "2025-12-17",
       "delivery_date": "2025-12-18",
-      "buyer_name": "Key Cannabis - KC East - Front St-DIS000078",
+      "buyer_name": "Key Cannabis - Independence -DIS000078",
       "buyer_license": "DIS000078",
       "current_inventory": 435.0
     },
@@ -7568,7 +7568,7 @@
       "payment_status": "completed",
       "order_date": "2026-03-30",
       "delivery_date": "2026-04-02",
-      "buyer_name": "Key Cannabis - KC East - Front St-DIS000078",
+      "buyer_name": "Key Cannabis - Independence -DIS000078",
       "buyer_license": "DIS000078"
     },
     {
@@ -7588,7 +7588,7 @@
       "payment_status": "completed",
       "order_date": "2026-03-30",
       "delivery_date": "2026-04-02",
-      "buyer_name": "Key Cannabis - KC East - Front St-DIS000078",
+      "buyer_name": "Key Cannabis - Independence -DIS000078",
       "buyer_license": "DIS000078"
     },
     {
@@ -12506,7 +12506,7 @@
       "payment_status": "unpaid",
       "order_date": "2026-08-26",
       "delivery_date": "2026-08-27",
-      "buyer_name": "Key Cannabis - KC East - Front St-DIS000078",
+      "buyer_name": "Key Cannabis - Independence -DIS000078",
       "buyer_license": "DIS000078"
     },
     {
@@ -13858,7 +13858,7 @@
       "payment_status": "unpaid",
       "order_date": "2026-10-26",
       "delivery_date": "2026-10-29",
-      "buyer_name": "Key Cannabis - KC East - Front St-DIS000078",
+      "buyer_name": "Key Cannabis - Independence -DIS000078",
       "buyer_license": "DIS000078"
     },
     {
