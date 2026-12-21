@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T18:30:48.288358+00:00",
+  "fetched_at": "2026-12-21T18:45:37.963314+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
@@ -66,10 +66,10 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "1000 Mg",
       "order_price": 47250,
-      "order_status": "Order Submitted",
+      "order_status": "Order Approved",
       "payment_status": "unpaid",
       "order_date": "2026-12-21",
-      "delivery_date": null,
+      "delivery_date": "2026-12-22",
       "buyer_name": "High Profile - Pineville-DIS000101",
       "buyer_license": "DIS000101",
       "current_inventory": 467.0
