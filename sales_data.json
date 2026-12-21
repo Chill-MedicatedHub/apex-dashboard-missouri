@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T17:21:58.262051+00:00",
+  "fetched_at": "2026-12-21T17:30:51.590188+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
@@ -1017,7 +1017,7 @@
       "delivery_date": "2025-12-10",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -2698,7 +2698,7 @@
       "delivery_date": "2025-12-18",
       "buyer_name": "Key Cannabis - Independence -DIS000078",
       "buyer_license": "DIS000078",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -7766,7 +7766,7 @@
       "delivery_date": "2026-04-07",
       "buyer_name": "Heartland Greenway, LLC dba The Dispensary-DIS000093",
       "buyer_license": "DIS000093",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8121,7 +8121,7 @@
       "delivery_date": "2026-04-16",
       "buyer_name": "Verts Neighborhood Dispensary-Kansas City-DIS000017",
       "buyer_license": "DIS000017",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8518,7 +8518,7 @@
       "delivery_date": "2026-05-12",
       "buyer_name": "Verts Neighborhood Dispensary-Dexter-DIS000128",
       "buyer_license": "DIS000128",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8620,7 +8620,7 @@
       "delivery_date": "2026-05-13",
       "buyer_name": "The Mint-DIS000161",
       "buyer_license": "DIS000161",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9162,7 +9162,7 @@
       "delivery_date": "2026-05-21",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11078,7 +11078,7 @@
       "delivery_date": "2026-06-11",
       "buyer_name": "Shangri-La Columbia, LLC-DIS000167",
       "buyer_license": "DIS000167",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11519,7 +11519,7 @@
       "delivery_date": "2026-07-07",
       "buyer_name": "Latitude Dispensary - Osage Beach-DIS000164",
       "buyer_license": "DIS000164",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12731,7 +12731,7 @@
       "delivery_date": "2026-09-22",
       "buyer_name": "Latitude Dispensary - Osage Beach-DIS000164",
       "buyer_license": "DIS000164",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13213,7 +13213,7 @@
       "delivery_date": "2026-10-01",
       "buyer_name": "Fresh Karma - Warrensburg-DIS000229",
       "buyer_license": "DIS000229",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14257,7 +14257,7 @@
       "delivery_date": "2026-11-05",
       "buyer_name": "Good Day Farm | Greenlight - Independence-DIS000061",
       "buyer_license": "DIS000061",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14550,7 +14550,7 @@
       "delivery_date": "2026-11-11",
       "buyer_name": "North Dispensary - Hillsboro-DIS000136",
       "buyer_license": "DIS000136",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14591,7 +14591,7 @@
       "delivery_date": "2026-11-11",
       "buyer_name": "North Dispensary - Pevely-DIS000165",
       "buyer_license": "DIS000165",
-      "current_inventory": 435.0
+      "current_inventory": 433.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15695,7 +15695,7 @@
       "name": "Chill Medicated-ExtremeX-4000mg-THC Body Rub 2000mg THC|2000mg CBD-1ct",
       "sku": "",
       "line": "Topicals & Wellness",
-      "qty": 435.0,
+      "qty": 433.0,
       "listed": true,
       "batches": 0
     },
