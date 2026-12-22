@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T20:15:38.287181+00:00",
+  "fetched_at": "2026-12-22T20:30:47.909784+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
@@ -30,7 +30,7 @@
       "delivery_date": "2026-12-23",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 451.0
+      "current_inventory": 466.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -51,7 +51,7 @@
       "delivery_date": "2026-12-22",
       "buyer_name": "High Profile - Pineville-DIS000101",
       "buyer_license": "DIS000101",
-      "current_inventory": 451.0
+      "current_inventory": 466.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15429,7 +15429,7 @@
       "delivery_date": "2026-12-10",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 451.0
+      "current_inventory": 466.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15450,7 +15450,7 @@
       "delivery_date": "2026-12-08",
       "buyer_name": "High Profile - Branson-DIS000211",
       "buyer_license": "DIS000211",
-      "current_inventory": 451.0
+      "current_inventory": 466.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15471,7 +15471,7 @@
       "delivery_date": "2026-12-08",
       "buyer_name": "High Profile - Pineville-DIS000101",
       "buyer_license": "DIS000101",
-      "current_inventory": 451.0
+      "current_inventory": 466.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15513,7 +15513,7 @@
       "delivery_date": "2026-12-17",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 451.0
+      "current_inventory": 466.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15724,7 +15724,7 @@
       "name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
       "sku": "",
       "line": "Topicals & Wellness",
-      "qty": 451.0,
+      "qty": 466.0,
       "listed": true,
       "batches": 0
     },
