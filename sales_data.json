@@ -1,37 +1,16 @@
 {
-  "fetched_at": "2026-12-22T16:00:57.577707+00:00",
+  "fetched_at": "2026-12-22T16:15:56.871936+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
     "Completed"
   ],
   "per_status_counts": {
-    "Open": 3,
-    "Completed": 749
+    "Open": 2,
+    "Completed": 750
   },
   "row_count": 752,
   "rows": [
-    {
-      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
-      "order": "45450",
-      "product_name": "Chill Medicated-Syrup-250mg-1ct-Strawberry",
-      "product_category": "Edibles & Drink",
-      "product_type": "Syrup",
-      "batch_name": "1A40C0300000E12000282435",
-      "potency": "248.88Mg",
-      "predominate_cannabinoid": "THC",
-      "quantity": 1,
-      "unit_of_measure": "Case",
-      "unit_size_weight": "250 Mg",
-      "order_price": 19687,
-      "order_status": "Delivered",
-      "payment_status": "unpaid",
-      "order_date": "2026-12-16",
-      "delivery_date": "2026-12-21",
-      "buyer_name": "Good Day Farm - Caruthersville-DIS000219",
-      "buyer_license": "DIS000219",
-      "current_inventory": 115.0
-    },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
       "order": "45503",
@@ -15535,6 +15514,27 @@
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
       "current_inventory": 466.0
+    },
+    {
+      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
+      "order": "45450",
+      "product_name": "Chill Medicated-Syrup-250mg-1ct-Strawberry",
+      "product_category": "Edibles & Drink",
+      "product_type": "Syrup",
+      "batch_name": "1A40C0300000E12000282435",
+      "potency": "248.88Mg",
+      "predominate_cannabinoid": "THC",
+      "quantity": 1,
+      "unit_of_measure": "Case",
+      "unit_size_weight": "250 Mg",
+      "order_price": 19687,
+      "order_status": "Complete",
+      "payment_status": "unpaid",
+      "order_date": "2026-12-16",
+      "delivery_date": "2026-12-21",
+      "buyer_name": "Good Day Farm - Caruthersville-DIS000219",
+      "buyer_license": "DIS000219",
+      "current_inventory": 115.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
