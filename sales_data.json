@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-24T17:01:11.060940+00:00",
+  "fetched_at": "2026-12-24T17:15:35.362387+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
     "Completed"
   ],
   "per_status_counts": {
-    "Open": 2,
+    "Open": 3,
     "Completed": 751
   },
-  "row_count": 753,
+  "row_count": 754,
   "rows": [
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -30,7 +30,7 @@
       "delivery_date": "2026-12-23",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 466.0
+      "current_inventory": 451.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -52,6 +52,27 @@
       "buyer_name": "Shangri-La Columbia South, LLC-DIS000172",
       "buyer_license": "DIS000172",
       "current_inventory": 100.0
+    },
+    {
+      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
+      "order": "45539",
+      "product_name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
+      "product_category": "Topicals & Wellness",
+      "product_type": "Balm",
+      "batch_name": "1A40C0300000E12000285750",
+      "potency": "1.06%",
+      "predominate_cannabinoid": "THC",
+      "quantity": 1,
+      "unit_of_measure": "Case",
+      "unit_size_weight": "1000 Mg",
+      "order_price": 52500,
+      "order_status": "Order Submitted",
+      "payment_status": "unpaid",
+      "order_date": "2026-12-24",
+      "delivery_date": null,
+      "buyer_name": "Heartland Greenway, LLC dba The Dispensary-DIS000093",
+      "buyer_license": "DIS000093",
+      "current_inventory": 451.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15429,7 +15450,7 @@
       "delivery_date": "2026-12-10",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 466.0
+      "current_inventory": 451.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15450,7 +15471,7 @@
       "delivery_date": "2026-12-08",
       "buyer_name": "High Profile - Branson-DIS000211",
       "buyer_license": "DIS000211",
-      "current_inventory": 466.0
+      "current_inventory": 451.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15471,7 +15492,7 @@
       "delivery_date": "2026-12-08",
       "buyer_name": "High Profile - Pineville-DIS000101",
       "buyer_license": "DIS000101",
-      "current_inventory": 466.0
+      "current_inventory": 451.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15513,7 +15534,7 @@
       "delivery_date": "2026-12-17",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 466.0
+      "current_inventory": 451.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15681,7 +15702,7 @@
       "delivery_date": "2026-12-22",
       "buyer_name": "High Profile - Pineville-DIS000101",
       "buyer_license": "DIS000101",
-      "current_inventory": 466.0
+      "current_inventory": 451.0
     }
   ],
   "inventory": [
@@ -15745,7 +15766,7 @@
       "name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
       "sku": "",
       "line": "Topicals & Wellness",
-      "qty": 466.0,
+      "qty": 451.0,
       "listed": true,
       "batches": 0
     },
