@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T14:00:53.550678+00:00",
+  "fetched_at": "2026-12-27T14:15:35.336809+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
@@ -66,10 +66,10 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "1000 Mg",
       "order_price": 52500,
-      "order_status": "Order Submitted",
+      "order_status": "Order Approved",
       "payment_status": "unpaid",
       "order_date": "2026-12-24",
-      "delivery_date": null,
+      "delivery_date": "2026-12-28",
       "buyer_name": "Heartland Greenway, LLC dba The Dispensary-DIS000093",
       "buyer_license": "DIS000093",
       "current_inventory": 451.0
