@@ -87,6 +87,14 @@ def push_to_chill(payload, market=None, source="apex"):
 # ----------------------------------------------------------------------------
 load_dotenv()
 
+# Sign in to Apex with APEX_EMAIL / APEX_PASSWORD (if set) and use that fresh
+# session for this run. Falls back to the APEX_COOKIE secret. See apex_login.py.
+try:
+    import apex_login
+    apex_login.apply()
+except ImportError:
+    pass
+
 
 def _int_env(name: str, default: int) -> int:
     """Read an int from the environment, tolerating missing OR blank values.
