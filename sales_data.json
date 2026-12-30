@@ -1,37 +1,16 @@
 {
-  "fetched_at": "2026-12-28T15:45:37.686176+00:00",
+  "fetched_at": "2026-12-30T18:55:11.983854+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
     "Completed"
   ],
   "per_status_counts": {
-    "Open": 6,
-    "Completed": 751
+    "Open": 7,
+    "Completed": 755
   },
-  "row_count": 757,
+  "row_count": 762,
   "rows": [
-    {
-      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
-      "order": "45503",
-      "product_name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
-      "product_category": "Topicals & Wellness",
-      "product_type": "Balm",
-      "batch_name": "1A40C0300000E12000285750",
-      "potency": "1.06%",
-      "predominate_cannabinoid": "THC",
-      "quantity": 1,
-      "unit_of_measure": "Case",
-      "unit_size_weight": "1000 Mg",
-      "order_price": 47250,
-      "order_status": "Delivered",
-      "payment_status": "unpaid",
-      "order_date": "2026-12-21",
-      "delivery_date": "2026-12-23",
-      "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
-      "buyer_license": "DIS000057",
-      "current_inventory": 406.0
-    },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
       "order": "45538",
@@ -55,69 +34,6 @@
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
-      "order": "45539",
-      "product_name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
-      "product_category": "Topicals & Wellness",
-      "product_type": "Balm",
-      "batch_name": "1A40C0300000E12000285750",
-      "potency": "1.06%",
-      "predominate_cannabinoid": "THC",
-      "quantity": 1,
-      "unit_of_measure": "Case",
-      "unit_size_weight": "1000 Mg",
-      "order_price": 52500,
-      "order_status": "Order Approved",
-      "payment_status": "unpaid",
-      "order_date": "2026-12-24",
-      "delivery_date": "2026-12-28",
-      "buyer_name": "Heartland Greenway, LLC dba The Dispensary-DIS000093",
-      "buyer_license": "DIS000093",
-      "current_inventory": 406.0
-    },
-    {
-      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
-      "order": "45541",
-      "product_name": "Chill Medicated-ExtremeX-4000mg-THC Body Rub 2000mg THC|2000mg CBD-1ct",
-      "product_category": "Topicals & Wellness",
-      "product_type": "Lotion",
-      "batch_name": "1A40C0300000E12000242840",
-      "potency": "2077.98Mg",
-      "predominate_cannabinoid": "THC",
-      "quantity": 1,
-      "unit_of_measure": "Case",
-      "unit_size_weight": "2000 Mg",
-      "order_price": 75000,
-      "order_status": "Order Approved",
-      "payment_status": "unpaid",
-      "order_date": "2026-12-27",
-      "delivery_date": "2026-12-28",
-      "buyer_name": "Latitude Dispensary - Osage Beach-DIS000164",
-      "buyer_license": "DIS000164",
-      "current_inventory": 403.0
-    },
-    {
-      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
-      "order": "45541",
-      "product_name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
-      "product_category": "Topicals & Wellness",
-      "product_type": "Balm",
-      "batch_name": "1A40C0300000E12000285750",
-      "potency": "1.06%",
-      "predominate_cannabinoid": "THC",
-      "quantity": 1,
-      "unit_of_measure": "Case",
-      "unit_size_weight": "1000 Mg",
-      "order_price": 52500,
-      "order_status": "Order Approved",
-      "payment_status": "unpaid",
-      "order_date": "2026-12-27",
-      "delivery_date": "2026-12-28",
-      "buyer_name": "Latitude Dispensary - Osage Beach-DIS000164",
-      "buyer_license": "DIS000164",
-      "current_inventory": 406.0
-    },
-    {
-      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
       "order": "45542",
       "product_name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
       "product_category": "Topicals & Wellness",
@@ -129,13 +45,118 @@
       "unit_of_measure": "Case",
       "unit_size_weight": "1000 Mg",
       "order_price": 47250,
-      "order_status": "Order Submitted",
+      "order_status": "Order Approved",
       "payment_status": "unpaid",
       "order_date": "2026-12-28",
-      "delivery_date": null,
+      "delivery_date": "2026-12-30",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 406.0
+      "current_inventory": 421.0
+    },
+    {
+      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
+      "order": "45558",
+      "product_name": "Chill Medicated-Syrup-500mg-1ct-Strawberry",
+      "product_category": "Edibles & Drink",
+      "product_type": "Syrup",
+      "batch_name": "1A40C0300000E12000230438",
+      "potency": "538.32Mg",
+      "predominate_cannabinoid": "THC",
+      "quantity": 1,
+      "unit_of_measure": "Case",
+      "unit_size_weight": "500 Mg",
+      "order_price": 30000,
+      "order_status": "Order Approved",
+      "payment_status": "unpaid",
+      "order_date": "2026-12-28",
+      "delivery_date": "2026-12-30",
+      "buyer_name": "Riverside Wellness-DIS000019",
+      "buyer_license": "DIS000019",
+      "current_inventory": 599.0
+    },
+    {
+      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
+      "order": "45558",
+      "product_name": "Chill Medicated-Zero Sugar Syrup-450mg-1ct-Blue Razz",
+      "product_category": "Edibles & Drink",
+      "product_type": "Syrup",
+      "batch_name": "1A40C0300000E12000243568",
+      "potency": "446.66Mg",
+      "predominate_cannabinoid": "THC",
+      "quantity": 1,
+      "unit_of_measure": "Case",
+      "unit_size_weight": "450 Mg",
+      "order_price": 30000,
+      "order_status": "Order Approved",
+      "payment_status": "unpaid",
+      "order_date": "2026-12-28",
+      "delivery_date": "2026-12-30",
+      "buyer_name": "Riverside Wellness-DIS000019",
+      "buyer_license": "DIS000019",
+      "current_inventory": 824.0
+    },
+    {
+      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
+      "order": "45558",
+      "product_name": "Chill Medicated-Syrup-650mg-1ct-Grape",
+      "product_category": "Edibles & Drink",
+      "product_type": "Syrup",
+      "batch_name": "1A40C0300000E12000243569",
+      "potency": "646.49Mg",
+      "predominate_cannabinoid": "THC",
+      "quantity": 1,
+      "unit_of_measure": "Case",
+      "unit_size_weight": "650 Mg",
+      "order_price": 30000,
+      "order_status": "Order Approved",
+      "payment_status": "unpaid",
+      "order_date": "2026-12-28",
+      "delivery_date": "2026-12-30",
+      "buyer_name": "Riverside Wellness-DIS000019",
+      "buyer_license": "DIS000019",
+      "current_inventory": 626.0
+    },
+    {
+      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
+      "order": "45561",
+      "product_name": "Chill Medicated-Zero Sugar Syrup-500mg-1ct-Lemon Lime",
+      "product_category": "Edibles & Drink",
+      "product_type": "Syrup",
+      "batch_name": "1A40C0300000E12000230440",
+      "potency": "548.18Mg",
+      "predominate_cannabinoid": "THC",
+      "quantity": 1,
+      "unit_of_measure": "Case",
+      "unit_size_weight": "500 Mg",
+      "order_price": 37500,
+      "order_status": "Order Approved",
+      "payment_status": "unpaid",
+      "order_date": "2026-12-29",
+      "delivery_date": "2027-01-05",
+      "buyer_name": "Shangri-La Jefferson, LLC-DIS000162",
+      "buyer_license": "DIS000162",
+      "current_inventory": 712.0
+    },
+    {
+      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
+      "order": "45562",
+      "product_name": "Chill Medicated-Zero Sugar Syrup-500mg-1ct-Lemon Lime",
+      "product_category": "Edibles & Drink",
+      "product_type": "Syrup",
+      "batch_name": "1A40C0300000E12000230440",
+      "potency": "548.18Mg",
+      "predominate_cannabinoid": "THC",
+      "quantity": 1,
+      "unit_of_measure": "Case",
+      "unit_size_weight": "500 Mg",
+      "order_price": 37500,
+      "order_status": "Order Approved",
+      "payment_status": "unpaid",
+      "order_date": "2026-12-29",
+      "delivery_date": "2027-01-05",
+      "buyer_name": "Shangri-La Columbia, LLC-DIS000167",
+      "buyer_license": "DIS000167",
+      "current_inventory": 712.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -1101,7 +1122,7 @@
       "delivery_date": "2025-12-10",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -2782,7 +2803,7 @@
       "delivery_date": "2025-12-18",
       "buyer_name": "Key Cannabis - Independence -DIS000078",
       "buyer_license": "DIS000078",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5108,7 +5129,7 @@
       "delivery_date": "2026-02-27",
       "buyer_name": "Hippos Springfield-DIS000087",
       "buyer_license": "DIS000087",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5171,7 +5192,7 @@
       "delivery_date": "2026-02-26",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5400,7 +5421,7 @@
       "delivery_date": "2026-03-04",
       "buyer_name": "Luxury Leaf Dispensary-DIS000060",
       "buyer_license": "DIS000060",
-      "current_inventory": 839.0
+      "current_inventory": 824.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5441,7 +5462,7 @@
       "delivery_date": "2026-03-06",
       "buyer_name": "Verts Neighborhood Dispensary-Kansas City-DIS000017",
       "buyer_license": "DIS000017",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5525,7 +5546,7 @@
       "delivery_date": "2026-03-06",
       "buyer_name": "Verts Neighborhood Dispensary-Joplin-DIS000091",
       "buyer_license": "DIS000091",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5609,7 +5630,7 @@
       "delivery_date": "2026-03-06",
       "buyer_name": "Verts Neighborhood Dispensary-Pacific-DIS000181",
       "buyer_license": "DIS000181",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -5756,7 +5777,7 @@
       "delivery_date": "2026-03-10",
       "buyer_name": "Verts Neighborhood Dispensary-Dexter-DIS000128",
       "buyer_license": "DIS000128",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -7244,7 +7265,7 @@
       "delivery_date": "2026-03-26",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 839.0
+      "current_inventory": 824.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -7427,7 +7448,7 @@
       "delivery_date": "2026-03-30",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -7850,7 +7871,7 @@
       "delivery_date": "2026-04-07",
       "buyer_name": "Heartland Greenway, LLC dba The Dispensary-DIS000093",
       "buyer_license": "DIS000093",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8163,7 +8184,7 @@
       "delivery_date": "2026-04-16",
       "buyer_name": "Verts Neighborhood Dispensary-Kansas City-DIS000017",
       "buyer_license": "DIS000017",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8205,7 +8226,7 @@
       "delivery_date": "2026-04-16",
       "buyer_name": "Verts Neighborhood Dispensary-Kansas City-DIS000017",
       "buyer_license": "DIS000017",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8602,7 +8623,7 @@
       "delivery_date": "2026-05-12",
       "buyer_name": "Verts Neighborhood Dispensary-Dexter-DIS000128",
       "buyer_license": "DIS000128",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -8704,7 +8725,7 @@
       "delivery_date": "2026-05-13",
       "buyer_name": "The Mint-DIS000161",
       "buyer_license": "DIS000161",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9246,7 +9267,7 @@
       "delivery_date": "2026-05-21",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9497,7 +9518,7 @@
       "delivery_date": "2026-05-29",
       "buyer_name": "GRD Liberty-DIS000039",
       "buyer_license": "DIS000039",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9623,7 +9644,7 @@
       "delivery_date": "2026-06-03",
       "buyer_name": "Hi-Pointe - St. Louis-DIS000210",
       "buyer_license": "DIS000210",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -9749,7 +9770,7 @@
       "delivery_date": "2026-06-09",
       "buyer_name": "Verts Neighborhood Dispensary-Joplin-DIS000091",
       "buyer_license": "DIS000091",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11162,7 +11183,7 @@
       "delivery_date": "2026-06-11",
       "buyer_name": "Shangri-La Columbia, LLC-DIS000167",
       "buyer_license": "DIS000167",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11603,7 +11624,7 @@
       "delivery_date": "2026-07-07",
       "buyer_name": "Latitude Dispensary - Osage Beach-DIS000164",
       "buyer_license": "DIS000164",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11891,7 +11912,7 @@
       "delivery_date": "2026-07-23",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 839.0
+      "current_inventory": 824.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11954,7 +11975,7 @@
       "delivery_date": "2026-07-30",
       "buyer_name": "GRD Liberty-DIS000039",
       "buyer_license": "DIS000039",
-      "current_inventory": 839.0
+      "current_inventory": 824.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -11975,7 +11996,7 @@
       "delivery_date": "2026-07-27",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12263,7 +12284,7 @@
       "delivery_date": "2026-09-01",
       "buyer_name": "Verts Neighborhood Dispensary-Joplin-DIS000091",
       "buyer_license": "DIS000091",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12815,7 +12836,7 @@
       "delivery_date": "2026-09-22",
       "buyer_name": "Latitude Dispensary - Osage Beach-DIS000164",
       "buyer_license": "DIS000164",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -12856,7 +12877,7 @@
       "delivery_date": "2026-09-23",
       "buyer_name": "Verts Neighborhood Dispensary-Pacific-DIS000181",
       "buyer_license": "DIS000181",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13297,7 +13318,7 @@
       "delivery_date": "2026-10-01",
       "buyer_name": "Fresh Karma - Warrensburg-DIS000229",
       "buyer_license": "DIS000229",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13401,7 +13422,7 @@
       "delivery_date": "2026-10-15",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13922,7 +13943,7 @@
       "delivery_date": "2026-11-05",
       "buyer_name": "Good Day Farm | Greenlight - Independence-DIS000061",
       "buyer_license": "DIS000061",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -13984,7 +14005,7 @@
       "delivery_date": "2026-11-05",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14257,7 +14278,7 @@
       "delivery_date": "2026-11-05",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 839.0
+      "current_inventory": 824.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14341,7 +14362,7 @@
       "delivery_date": "2026-11-05",
       "buyer_name": "Good Day Farm | Greenlight - Independence-DIS000061",
       "buyer_license": "DIS000061",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14634,7 +14655,7 @@
       "delivery_date": "2026-11-11",
       "buyer_name": "North Dispensary - Hillsboro-DIS000136",
       "buyer_license": "DIS000136",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14675,7 +14696,7 @@
       "delivery_date": "2026-11-11",
       "buyer_name": "North Dispensary - Pevely-DIS000165",
       "buyer_license": "DIS000165",
-      "current_inventory": 403.0
+      "current_inventory": 418.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14737,7 +14758,7 @@
       "delivery_date": "2026-11-19",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 641.0
+      "current_inventory": 626.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -14862,7 +14883,7 @@
       "delivery_date": "2026-12-03",
       "buyer_name": "Riverside Wellness-DIS000019",
       "buyer_license": "DIS000019",
-      "current_inventory": 839.0
+      "current_inventory": 824.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15513,7 +15534,7 @@
       "delivery_date": "2026-12-10",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 406.0
+      "current_inventory": 421.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15534,7 +15555,7 @@
       "delivery_date": "2026-12-08",
       "buyer_name": "High Profile - Branson-DIS000211",
       "buyer_license": "DIS000211",
-      "current_inventory": 406.0
+      "current_inventory": 421.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15555,7 +15576,7 @@
       "delivery_date": "2026-12-08",
       "buyer_name": "High Profile - Pineville-DIS000101",
       "buyer_license": "DIS000101",
-      "current_inventory": 406.0
+      "current_inventory": 421.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15597,7 +15618,7 @@
       "delivery_date": "2026-12-17",
       "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
       "buyer_license": "DIS000057",
-      "current_inventory": 406.0
+      "current_inventory": 421.0
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
@@ -15748,6 +15769,27 @@
     },
     {
       "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
+      "order": "45503",
+      "product_name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
+      "product_category": "Topicals & Wellness",
+      "product_type": "Balm",
+      "batch_name": "1A40C0300000E12000285750",
+      "potency": "1.06%",
+      "predominate_cannabinoid": "THC",
+      "quantity": 1,
+      "unit_of_measure": "Case",
+      "unit_size_weight": "1000 Mg",
+      "order_price": 47250,
+      "order_status": "Complete",
+      "payment_status": "unpaid",
+      "order_date": "2026-12-21",
+      "delivery_date": "2026-12-23",
+      "buyer_name": "Clovr Dispensary - Kansas City - Wornall-DIS000057",
+      "buyer_license": "DIS000057",
+      "current_inventory": 421.0
+    },
+    {
+      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
       "order": "45519",
       "product_name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
       "product_category": "Topicals & Wellness",
@@ -15765,7 +15807,70 @@
       "delivery_date": "2026-12-22",
       "buyer_name": "High Profile - Pineville-DIS000101",
       "buyer_license": "DIS000101",
-      "current_inventory": 406.0
+      "current_inventory": 421.0
+    },
+    {
+      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
+      "order": "45539",
+      "product_name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
+      "product_category": "Topicals & Wellness",
+      "product_type": "Balm",
+      "batch_name": "1A40C0300000E12000285750",
+      "potency": "1.06%",
+      "predominate_cannabinoid": "THC",
+      "quantity": 1,
+      "unit_of_measure": "Case",
+      "unit_size_weight": "1000 Mg",
+      "order_price": 52500,
+      "order_status": "Complete",
+      "payment_status": "unpaid",
+      "order_date": "2026-12-24",
+      "delivery_date": "2026-12-28",
+      "buyer_name": "Heartland Greenway, LLC dba The Dispensary-DIS000093",
+      "buyer_license": "DIS000093",
+      "current_inventory": 421.0
+    },
+    {
+      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
+      "order": "45541",
+      "product_name": "Chill Medicated-ExtremeX-4000mg-THC Body Rub 2000mg THC|2000mg CBD-1ct",
+      "product_category": "Topicals & Wellness",
+      "product_type": "Lotion",
+      "batch_name": "1A40C0300000E12000242840",
+      "potency": "2077.98Mg",
+      "predominate_cannabinoid": "THC",
+      "quantity": 1,
+      "unit_of_measure": "Case",
+      "unit_size_weight": "2000 Mg",
+      "order_price": 75000,
+      "order_status": "Complete",
+      "payment_status": "unpaid",
+      "order_date": "2026-12-27",
+      "delivery_date": "2026-12-28",
+      "buyer_name": "Latitude Dispensary - Osage Beach-DIS000164",
+      "buyer_license": "DIS000164",
+      "current_inventory": 418.0
+    },
+    {
+      "distributor_name": "Green Four Ventures dba CLOVR or Red Dart Ventures dba Cultur",
+      "order": "45541",
+      "product_name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
+      "product_category": "Topicals & Wellness",
+      "product_type": "Balm",
+      "batch_name": "1A40C0300000E12000285750",
+      "potency": "1.06%",
+      "predominate_cannabinoid": "THC",
+      "quantity": 1,
+      "unit_of_measure": "Case",
+      "unit_size_weight": "1000 Mg",
+      "order_price": 52500,
+      "order_status": "Complete",
+      "payment_status": "unpaid",
+      "order_date": "2026-12-27",
+      "delivery_date": "2026-12-28",
+      "buyer_name": "Latitude Dispensary - Osage Beach-DIS000164",
+      "buyer_license": "DIS000164",
+      "current_inventory": 421.0
     }
   ],
   "inventory": [
@@ -15781,7 +15886,7 @@
       "name": "Chill Medicated-Syrup-500mg-1ct-Strawberry",
       "sku": "",
       "line": "Edibles & Drink",
-      "qty": 217.0,
+      "qty": 202.0,
       "listed": true,
       "batches": 0
     },
@@ -15805,7 +15910,7 @@
       "name": "Chill Medicated-Zero Sugar Syrup-500mg-1ct-Lemon Lime",
       "sku": "",
       "line": "Edibles & Drink",
-      "qty": 30.0,
+      "qty": 507.0,
       "listed": true,
       "batches": 0
     },
@@ -15821,7 +15926,7 @@
       "name": "Chill Medicated-ExtremeX-4000mg-THC Body Rub 2000mg THC|2000mg CBD-1ct",
       "sku": "",
       "line": "Topicals & Wellness",
-      "qty": 403.0,
+      "qty": 418.0,
       "listed": true,
       "batches": 0
     },
@@ -15829,7 +15934,7 @@
       "name": "Chill Medicated-Subzero Roll on-1000mg-1ct-Original",
       "sku": "",
       "line": "Topicals & Wellness",
-      "qty": 406.0,
+      "qty": 421.0,
       "listed": true,
       "batches": 0
     },
@@ -15837,7 +15942,7 @@
       "name": "Chill Medicated-Zero Sugar Syrup-450mg-1ct-Blue Razz",
       "sku": "",
       "line": "Edibles & Drink",
-      "qty": 839.0,
+      "qty": 824.0,
       "listed": true,
       "batches": 0
     },
@@ -15861,7 +15966,7 @@
       "name": "Chill Medicated-Syrup-650mg-1ct-Grape",
       "sku": "",
       "line": "Edibles & Drink",
-      "qty": 641.0,
+      "qty": 626.0,
       "listed": true,
       "batches": 0
     }
@@ -15869,7 +15974,7 @@
   "_inventory_debug": {
     "top_level_type": "list",
     "top_level_keys": null,
-    "item_count": 18,
+    "item_count": 17,
     "first_item": {
       "name": "Chill Medicated-Syrup-250mg-1ct-Strawberry",
       "brand": "Chill Medicated",
