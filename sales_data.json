@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T16:15:35.315143+00:00",
+  "fetched_at": "2026-12-31T16:30:47.341605+00:00",
   "distributor_id": 6267,
   "statuses": [
     "Open",
@@ -14752,7 +14752,7 @@
       "unit_size_weight": "500 Mg",
       "order_price": 30000,
       "order_status": "Complete",
-      "payment_status": "unpaid",
+      "payment_status": "completed",
       "order_date": "2026-11-27",
       "delivery_date": "2026-12-03",
       "buyer_name": "Riverside Wellness-DIS000019",
@@ -14773,7 +14773,7 @@
       "unit_size_weight": "450 Mg",
       "order_price": 30000,
       "order_status": "Complete",
-      "payment_status": "unpaid",
+      "payment_status": "completed",
       "order_date": "2026-11-27",
       "delivery_date": "2026-12-03",
       "buyer_name": "Riverside Wellness-DIS000019",
